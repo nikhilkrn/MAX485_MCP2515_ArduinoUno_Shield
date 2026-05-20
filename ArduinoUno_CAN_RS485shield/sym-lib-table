@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "MAX485_module")(type "KiCad")(uri "${KIPRJMOD}/MAX485_module.kicad_sym")(options "")(descr ""))
+  (lib (name "max485_module")(type "KiCad")(uri "${KIPRJMOD}/max485_module.kicad_sym")(options "")(descr ""))
+)
